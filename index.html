@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Challenge</title>
+    <style>
+        body {
+            background-color: #111; /* Dark, intense gym vibe */
+            color: white;
+            font-family: 'Arial Black', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        /* The Initial Link */
+        .cta-link {
+            color: #ff3e3e; /* Action Red */
+            text-decoration: none;
+            font-size: 1.5rem;
+            border: 2px solid #ff3e3e;
+            padding: 15px 30px;
+            transition: 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .cta-link:hover {
+            background-color: #ff3e3e;
+            color: black;
+            box-shadow: 0 0 20px #ff3e3e;
+        }
+
+        /* The Secret Message (Hidden at first) */
+        #message {
+            display: none; 
+            text-align: center;
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        /* Show the message when the URL has #message at the end */
+        #message:target {
+            display: block;
+        }
+
+        /* Hide the link when the message is shown */
+        #message:target ~ .cta-link {
+            display: none;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .highlight {
+            color: #ff3e3e;
+            font-size: 4rem;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="message">
+        <p>NO EXCUSES.</p>
+        <span class="highlight">GYM: 5 PM SHARP</span>
+        <p>BE THERE OR STAY THE SAME.</p>
+    </div>
+
+    <a href="#message" class="cta-link">Click for your orders</a>
+
+</body>
+</html>
